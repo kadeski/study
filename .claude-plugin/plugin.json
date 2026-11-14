@@ -1,0 +1,22 @@
+{
+  "name": "study",
+  "version": "2.0.0",
+  "description": "Learn one goal at a time in a Claude Code chat: probe where you are, plan the shortest path, learn one step at a time with checks, practice later, and build a knowledge graph that carries across sessions.",
+  "author": {
+    "name": "Kaden Staker"
+  },
+  "repository": "https://github.com/kadeski/study",
+  "homepage": "https://github.com/kadeski/study/tree/directory",
+  "documentationUrl": "https://github.com/kadeski/study/tree/directory#readme",
+  "supportUrl": "https://github.com/kadeski/study/issues",
+  "privacyPolicyUrl": "https://github.com/kadeski/study/tree/directory#privacy",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "tutor",
+    "education",
+    "practice",
+    "knowledge-graph",
+    "study"
+  ]
+}
